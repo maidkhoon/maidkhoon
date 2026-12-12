@@ -1,6 +1,6 @@
 <!-- Header wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,100:00ccff&height=210&section=header&text=Dharmender%20Kumar&fontSize=52&fontColor=0a0a0a&fontAlignY=36&desc=Founder%20%C2%B7%20FTAS%20(Fintech%20Automated%20Solutions)&descSize=18&descAlignY=58&animation=fadeIn" alt="Dharmender Kumar, Founder of FTAS" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,100:00ccff&height=210&section=header&text=Dharam%20Thakur&fontSize=52&fontColor=0a0a0a&fontAlignY=36&desc=Real%20name%20Dharmender%20Kumar%20%C2%B7%20Founder%2C%20FTAS&descSize=18&descAlignY=58&animation=fadeIn" alt="Dharam Thakur (real name Dharmender Kumar), Founder of FTAS" width="100%" />
 </p>
 
 <!-- Typing animation -->
