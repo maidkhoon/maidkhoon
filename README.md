@@ -5,13 +5,13 @@
 
 <!-- Typing animation -->
 <p align="center">
-  <a href="https://dk.ftas.in">
+  <a href="https://dkthakur.in">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00FF88&center=true&vCenter=true&width=640&lines=AI-powered+applications+%26+SaaS+products;Web+development+%26+automation;Founder+%40+FTAS%2C+Karsog;Turning+ideas+into+real-world+tech+%F0%9F%9A%80" alt="Typing: AI-powered applications and SaaS products, web development and automation, Founder at FTAS" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://dk.ftas.in"><img src="https://img.shields.io/badge/Portfolio-dk.ftas.in-00ff88?style=for-the-badge&logo=googlechrome&logoColor=0a0a0a&labelColor=0a0a0a" alt="Portfolio dk.ftas.in" /></a>
+  <a href="https://dkthakur.in"><img src="https://img.shields.io/badge/Portfolio-dkthakur.in-00ff88?style=for-the-badge&logo=googlechrome&logoColor=0a0a0a&labelColor=0a0a0a" alt="Portfolio dkthakur.in" /></a>
   <a href="https://www.ftas.in"><img src="https://img.shields.io/badge/Company-ftas.in-00ccff?style=for-the-badge&logo=rocket&logoColor=0a0a0a&labelColor=0a0a0a" alt="Company ftas.in" /></a>
   <a href="https://cal.com/dharmender-kumar-dk-tlmxgq/15min"><img src="https://img.shields.io/badge/Book-15--min%20call-ffffff?style=for-the-badge&logo=googlecalendar&logoColor=0a0a0a&labelColor=0a0a0a" alt="Book a 15-minute call" /></a>
   <img src="https://komarev.com/ghpvc/?username=maidkhoon&label=Profile%20views&color=00ff88&style=for-the-badge" alt="Profile views" />
